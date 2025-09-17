@@ -1,0 +1,11 @@
+streamlit
+psutil
+requests
+pandas
+folium
+streamlit-folium
+speedtest-cli
+plotly
+openpyxl
+fpdf
+pyttsx3
